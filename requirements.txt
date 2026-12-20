@@ -4,10 +4,7 @@ pydantic>=2.0.0
 python-dotenv>=1.0.0
 
 # MCP Server
-mcp-server>=0.1.4
-
-# Data handling
-statistics>=1.0.3
+mcp>=1.2.0,<2
 
 # Async utilities
 aiohappyeyeballs>=2.6.0

@@ -101,7 +101,6 @@ All tools use a consistent `fred_` prefix for clear namespace management:
 - `fred_compare_series`: Compare multiple economic indicators over a specified time period
 - `fred_calculate_statistics`: Calculate basic statistics for a FRED series
 - `fred_detect_trends`: Identify trends in FRED economic data
-- `analyze_economic_trends`: Analyze trends in economic indicators over time
 
 ## Available Prompts
 

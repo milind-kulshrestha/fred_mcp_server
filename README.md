@@ -27,19 +27,15 @@ This server provides access to Federal Reserve Economic Data (FRED) using the FR
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/fred-mcp-server.git
-cd fred-mcp-server
+git clone https://github.com/milind-kulshrestha/fred_mcp_server.git
+cd fred_mcp_server
 
 # Create a virtual environment
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
-# Install the package
-# Install with pip
-pip install .
-
-# Install with UV (recommended for exact dependency versions)
-uv pip install .
+# Install dependencies
+pip install -r requirements.txt
 ```
 
 ## Configuration
@@ -56,11 +52,8 @@ The server can be configured using environment variables:
 ### Running the Server
 
 ```bash
-# Run directly
+cd src
 python -m fred_mcp_server
-
-# Or using the installed script
-fred-mcp
 ```
 
 ### Using with Claude for Desktop
@@ -90,8 +83,7 @@ To use with Claude for Desktop, add this server to your Claude configuration fil
 ```
 
 **Notes:**
-- Replace `<PATH_TO_FRED_MCP_SERVER>` with the absolute path to your fred directory
-- You can use `"command": "uv"` with `"args": ["run", "-m", "fred_mcp_server"]` if using the uv package manager
+- Replace `<PATH_TO_FRED_MCP_SERVER>` with the absolute path to your clone of this repository
 
 **Note:** Replace `your_fred_api_key_here` with your actual FRED API key. You can obtain a free API key by registering at https://fred.stlouisfed.org/docs/api/api_key.html
 
@@ -125,4 +117,4 @@ This product uses the FRED® API but is not endorsed or certified by the Federal
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
